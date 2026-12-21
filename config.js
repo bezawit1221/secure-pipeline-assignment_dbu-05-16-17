@@ -1,4 +1,4 @@
-// Safe test marker for the Gitleaks assignment
-const TEST_SECRET = "DEMO_SECRET_FOR_GITLEAKS_TEST_123456789";
+// Read the AWS key from an environment variable
+const AWS_KEY = process.env.AWS_KEY;
 
-module.exports = { TEST_SECRET };
+module.exports = { AWS_KEY };
