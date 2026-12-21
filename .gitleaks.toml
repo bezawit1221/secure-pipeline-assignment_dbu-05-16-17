@@ -1,0 +1,7 @@
+title = "Safe assignment test rules"
+
+[[rules]]
+id = "assignment-test-marker"
+description = "Detects the harmless assignment test marker"
+regex = '''DEMO_SECRET_FOR_GITLEAKS_TEST_[0-9]+'''
+tags = ["test"]
