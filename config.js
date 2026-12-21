@@ -1,4 +1,4 @@
-// AWS configuration for security testing
-const AWS_KEY = "AKIAIOSFODNN7EXAMPLE";
+// Safe test marker for the Gitleaks assignment
+const TEST_SECRET = "DEMO_SECRET_FOR_GITLEAKS_TEST_123456789";
 
-module.exports = { AWS_KEY };
+module.exports = { TEST_SECRET };
