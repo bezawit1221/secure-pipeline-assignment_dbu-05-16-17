@@ -1,0 +1,16 @@
+security_policy:
+  hard_gate:
+    severity:
+      - CRITICAL
+    action: fail
+
+  soft_gate:
+    severity:
+      - MEDIUM
+      - LOW
+    action: warn
+
+  exceptions:
+    - cve: CVE-2025-0001
+      reason: "Approved temporary exception for this assignment"
+      expires: 2027-01-20
